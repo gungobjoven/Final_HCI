@@ -1,0 +1,115 @@
+.contact {
+  padding: 120px 30px;
+  text-align: center;
+  max-width: 1000px;
+  margin: 0 auto 100px;
+  position: relative;
+}
+
+/* ===== TITLE ===== */
+.contact h2 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  background: linear-gradient(135deg, #007bff, #00d4ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.contact h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  margin: 12px auto 0;
+  background: linear-gradient(135deg, #007bff, #00d4ff);
+  border-radius: 10px;
+}
+
+/* ===== DESCRIPTION ===== */
+.contact p {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 35px;
+}
+
+/* ===== CONTACT CARD ===== */
+.contact-box {
+  background: linear-gradient(135deg, #ffffff, #f8faff);
+  padding: 35px 30px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.06);
+  transition: all 0.4s ease;
+  max-width: 600px;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+}
+
+/* glowing accent */
+.contact-box::before {
+  content: "";
+  position: absolute;
+  top: -70px;
+  right: -70px;
+  width: 180px;
+  height: 180px;
+  background: radial-gradient(circle, rgba(0, 123, 255, 0.15), transparent 70%);
+  border-radius: 50%;
+}
+
+/* hover */
+.contact-box:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== TEXT ===== */
+.contact-box p {
+  font-size: 16px;
+  margin: 14px 0;
+  color: #333;
+}
+
+.contact-box strong {
+  background: linear-gradient(135deg, #007bff, #00d4ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 600;
+}
+
+/* ===== FADE-IN ===== */
+.contact {
+  animation: fadeUp 1s ease forwards;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .contact {
+    padding: 80px 20px;
+  }
+
+  .contact h2 {
+    font-size: 30px;
+  }
+
+  .contact p {
+    font-size: 16px;
+  }
+
+  .contact-box {
+    padding: 25px 20px;
+  }
+}
